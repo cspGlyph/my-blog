@@ -1,5 +1,23 @@
 const cves = [
   {
+    id: "CVE-2026-129969",
+    title: "Memory Allocation with Excessive Size Value Vulnerability in Autodesk Revit",
+    severity: "MEDIUM",
+    cvss: "5.5",
+    description:
+      "A maliciously crafted PDF file, when imported into Autodesk Revit, can trigger a Memory Allocation with Excessive Size Value vulnerability. A malicious actor may leverage this vulnerability to cause excessive memory consumption, potentially resulting in the application terminating unexpectedly.",
+    link: "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0024",
+  },
+  {
+    id: "CVE-2026-129970",
+    title: "NULL Pointer Dereference Vulnerability in Autodesk Revit",
+    severity: "MEDIUM",
+    cvss: "5.5",
+    description:
+      "A maliciously crafted PNG file, when imported into Autodesk Revit, can trigger a NULL Pointer Dereference vulnerability. A malicious actor may leverage this vulnerability to cause the application to terminate unexpectedly, resulting in a denial-of-service.",
+    link: "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0025",
+  },
+  {
     id: "CVE-2026-14255",
     title: "Uncontrolled Recursion Vulnerability in Certain Autodesk Products",
     severity: "MEDIUM",
