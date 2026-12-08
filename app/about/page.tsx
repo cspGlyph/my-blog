@@ -1,7 +1,7 @@
 const links = [
   { label: "X / Twitter", href: "https://x.com/kbksi_" },
   { label: "HackerOne", href: "https://hackerone.com/kbksi" },
-  { label: "Bugcrowd", href: "https://bugcrowd.com/h/heapglyph" },
+  { label: "Bugcrowd", href: "https://bugcrowd.com/h/cspglyph" },
   { label: "YesWeHack", href: "https://yeswehack.com/hunters/kymu" },
   { label: "Email", href: "mailto:kimuxsxs@gmail.com" },
 ];
